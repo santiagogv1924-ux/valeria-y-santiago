@@ -1,0 +1,157 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:linear-gradient(to bottom, #fffaf7, #fdeeee);
+    color:#444;
+    overflow-x:hidden;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-family:'Great Vibes', cursive;
+    font-size:90px;
+    color:#d88c9a;
+}
+
+.intro{
+    margin-top:20px;
+    font-size:20px;
+    max-width:700px;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:40px;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    background:#e8b4bc;
+    color:white;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+.timeline{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:80px 0;
+}
+
+.card{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:40px;
+    margin:100px 0;
+    background:rgba(255,255,255,0.5);
+    padding:30px;
+    border-radius:30px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.reverse{
+    flex-direction:row-reverse;
+}
+
+.text{
+    flex:1;
+}
+
+.text span{
+    color:#c98b96;
+    font-weight:600;
+}
+
+.text h2{
+    margin:15px 0;
+    font-size:35px;
+    color:#b76e79;
+}
+
+.text p{
+    line-height:1.9;
+}
+
+.photo{
+    flex:1;
+}
+
+.photo img{
+    width:100%;
+    border-radius:25px;
+    object-fit:cover;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+.counter-section{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.counter-section h2{
+    font-size:50px;
+    margin-bottom:30px;
+    color:#c97b8c;
+}
+
+#counter{
+    font-size:35px;
+    font-weight:600;
+}
+
+.letter{
+    padding:120px 20px;
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+}
+
+.letter h2{
+    font-family:'Great Vibes', cursive;
+    font-size:70px;
+    color:#d28b98;
+    margin-bottom:40px;
+}
+
+.letter p{
+    font-size:20px;
+    line-height:2;
+    margin-bottom:30px;
+}
+
+@media(max-width:900px){
+
+    .card,
+    .reverse{
+        flex-direction:column;
+    }
+
+    .hero-content h1{
+        font-size:60px;
+    }
+
+    .text h2{
+        font-size:28px;
+    }
+
+}
